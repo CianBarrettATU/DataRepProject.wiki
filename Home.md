@@ -52,7 +52,7 @@ cd Backend
 
 ![image](https://github.com/user-attachments/assets/efcd5569-f32d-496a-8f0d-ab72dff6b12b)
 
-## Review Page
+## Reviews Page
 
 * Allows the user to be redirected to each games review page.
 * Can view users positive recommendation percentage.
